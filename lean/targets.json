@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-012251-C740-ErdosPomeranceDistinctMultiplesAsymptoticConstant",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "c430fbf184c2926f7a605ca0fdb561c6b8e11ab83b6c3458b8880f5dce250b86",
+      "source": {
+        "revision": "6d5b252b2db8ac7f1eea057b0ee3491bbf73ebcb",
+        "path": "README.md",
+        "sha256": "23bdc41c50ea9c0bbbfb555304ac7ac65b40cd07a5a2fadc33b711f0737dd09d",
+        "authors": [
+          "Paul Erdős",
+          "Carl Pomerance"
+        ],
+        "locator": "Section 1, Problem 1, printed page 147. Problem 710, the final displayed formula in the commentary.",
+        "prior_credit": "Erdős and Pomerance posed the general asymptotic question. The index gives the displayed constant as a claim from a linked manuscript. The source used here fixes the claimed formula."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a positive integer $n$, let $L(n)$ be the least positive integer length such that the open interval $(n,n+L(n))$ contains pairwise distinct integers $a_1,\\ldots,a_n$ with $k\\mid a_k$ for every $1\\le k\\le n$. Is it true that $$\\lim_{n\\to\\infty}\\frac{L(n)}{n\\sqrt{\\log n}}=\\frac{\\sqrt{2}}{e}?$$",
+          "title": "Erdős–Pomerance distinct multiples with the reported asymptotic constant",
+          "value": "The leading constant specifies a concrete answer to the asymptotic problem. Converting the original inclusive endpoint to an open interval length changes the length by one."
+        },
+        "zh": {
+          "statement": "对于正整数 $n$，令 $L(n)$ 为使开区间 $(n,n+L(n))$ 包含两两互异的整数 $a_1,\\ldots,a_n$ 的最小正整数长度，并要求每个 $1\\le k\\le n$ 都满足 $k\\mid a_k$。是否有 $$\\lim_{n\\to\\infty}\\frac{L(n)}{n\\sqrt{\\log n}}=\\frac{\\sqrt{2}}{e}?$$",
+          "title": "Erdős–Pomerance 互异倍数问题的渐近常数",
+          "value": "该常数把渐近问题固定成一个可证明或否证的命题。原文计入右端点，改成开区间长度时只差一。"
+        }
+      }
+    }
+  }
 }
